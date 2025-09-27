@@ -1,0 +1,5 @@
+tensorflow
+tensorflow_io
+confluent_kafka
+numpy
+scikit-learn
